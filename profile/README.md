@@ -1,19 +1,14 @@
-# UrFriends!
+# UrHumans
 
-Thank you for taking interest in UrFriends
+UrHumans is a private phonebook for keeping in touch.
+Choose how often you want to reach out to each person. When you talk, jot
+down what you discussed. Your dashboard shows who’s due for a call.
+Open their history to pick up where you left off.
 
-The goal of this app is to help people to build and maintain relationships
+## How it started
 
-The initial concept was inspired by things like:
+One inspiration was my grandmother Faye. She kept up with an enormous
+circle of friends using a simple address book and a landline.
+UrHumans brings that habit to the web.
 
-- Benjamin Franklin's daily routines
-- Various people whose relationship organizational schools have been proven effective including politicians, innovators, and other world leaders.
-- Marcus Aurelius's Meditations... was his personal journal
-- My grandmother Faye, who had an immense social circle and maintained it with a cheap address book and a landline
-- The non-interaction that has come with many contemporary forms of social media
-
-<a href="https://public--urfriends-beta.us-central1.hosted.app/" target="_blank">The latest deployment of the UrFriends beta</a>
-
-Here is an initial concept illustration:
-
-<img src="https://jayhcrawford-webimages.s3.us-east-2.amazonaws.com/UrFriends/wireframe-low-res.jpg" />
+[Visit UrHumans](https://urhumans.com)
